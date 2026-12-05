@@ -28,7 +28,7 @@ I did not confirm any exploitable vulnerabilities on my laptop. One of the main 
 ## Project documentation
 
 * [Investigation Log](Findings/) – A detailed record of all 14 activities.
-* [Final Report](Final%20Report/) – A summary of my findings, recommendations and what I learned.
+* [Final report](Final%20Report/) – A summary of my findings, recommendations and what I learned.
 * [Screenshots](Screenshots/) – 18 selected screenshots showing practical evidence from the project.
 
 ## Next steps
